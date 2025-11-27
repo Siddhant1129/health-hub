@@ -1,0 +1,122 @@
+{
+  "patients": [
+    {
+      "name": "reza ",
+      "idNumber": "3322",
+      "appointmentDate": "2023-11-06",
+      "appointmentTime": "03:19",
+      "typeOfSickness": "butox",
+      "levelOfUrgency": "urgent",
+      "phone": "090777654",
+      "id": 24
+    },
+    {
+      "name": "soroosh",
+      "idNumber": "43434434",
+      "appointmentDate": "2023-11-06",
+      "appointmentTime": "03:33",
+      "typeOfSickness": "surgery",
+      "levelOfUrgency": "urgent",
+      "phone": "09023123123",
+      "id": 25
+    },
+    {
+      "name": "yasmin",
+      "idNumber": "111111111111",
+      "appointmentDate": "2023-11-06",
+      "appointmentTime": "08:39",
+      "typeOfSickness": "gel",
+      "levelOfUrgency": "urgent",
+      "phone": "09137654811",
+      "id": 26
+    },
+    {
+      "name": "asal",
+      "idNumber": "2222",
+      "appointmentDate": "2023-11-17",
+      "appointmentTime": "15:55",
+      "typeOfSickness": "butox",
+      "levelOfUrgency": "normal",
+      "phone": "09025477288",
+      "id": 27
+    },
+    {
+      "name": "hamid",
+      "idNumber": "1231214",
+      "appointmentDate": "2023-12-20",
+      "appointmentTime": "01:11",
+      "typeOfSickness": "butox",
+      "levelOfUrgency": "urgent",
+      "phone": "091203913",
+      "id": 28
+    },
+    {
+      "name": "sadeq",
+      "idNumber": "12313111",
+      "appointmentDate": "2023-12-19",
+      "appointmentTime": "15:10",
+      "typeOfSickness": "surgery",
+      "levelOfUrgency": "urgent",
+      "phone": "09017656333",
+      "id": 29
+    },
+    {
+      "name": "ahmad",
+      "idNumber": "1234156",
+      "appointmentDate": "2023-12-21",
+      "appointmentTime": "11:27",
+      "typeOfSickness": "butox",
+      "levelOfUrgency": "normal",
+      "phone": "091222111111",
+      "id": 31
+    }
+  ],
+  "groups": [
+    {
+      "id": 1,
+      "levelOfUrgency": "urgent"
+    },
+    {
+      "id": 2,
+      "levelOfUrgency": "normal"
+    },
+    {
+      "id": 3,
+      "levelOfUrgency": "low"
+    }
+  ],
+  "sickness": [
+    {
+      "id": 1,
+      "typeOfSickness": "butox"
+    },
+    {
+      "id": 2,
+      "typeOfSickness": "surgery"
+    },
+    {
+      "id": 3,
+      "typeOfSickness": "gel"
+    }
+  ],
+  "users": [
+    {
+      "firstName": "Soroosh",
+      "lastName": "Aghaei",
+      "number": "+989020771401",
+      "email": "sshhwggdd@gmail.com",
+      "password": "1",
+      "rePassword": "1",
+      "id": 1
+    },
+    {
+      "firstName": "negin",
+      "lastName": "haseli",
+      "number": "09229189402",
+      "email": "sjsjshw@gmail.com",
+      "password": "12345678",
+      "rePassword": "12345678",
+      "id": 2
+    }
+  ]
+}
